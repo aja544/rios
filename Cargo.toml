@@ -1,0 +1,15 @@
+[package]
+name = "rServer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+io-uring = "0.6"
+libc = "0.2"
+rustls = "0.21"
+rustls-pemfile = "1.0"
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
